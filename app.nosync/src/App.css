@@ -1,0 +1,124 @@
+:root {
+  --purple: #7B2CBF;
+  --purple-light: #9D4EDD;
+}
+
+.text-purple {
+  color: var(--purple) !important;
+}
+
+.bg-purple {
+  background: linear-gradient(135deg, var(--purple), var(--purple-light)) !important;
+}
+
+.btn-purple {
+  background-color: var(--purple);
+  color: white;
+  border: none;
+  transition: all 0.3s ease;
+}
+
+.btn-purple:hover {
+  background-color: var(--purple-light);
+  transform: translateY(-2px);
+}
+
+.btn-purple:disabled {
+  background-color: #b19cd9;
+}
+
+.border-purple {
+  border-color: var(--purple) !important;
+}
+
+.upload-box {
+  width: 800px;
+  height: 200px;
+  border: 2px dashed #dee2e6;
+  transition: all 0.3s ease;
+  background: #f8f9fa;
+}
+
+.upload-box:hover:not(.processing) {
+  border-color: var(--purple);
+  background: rgba(123, 44, 191, 0.05);
+}
+
+.upload-icon {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+.translation-box {
+  min-height: 200px;
+  padding: 1rem;
+  border-radius: 8px !important;
+  border: 2px solid #e9ecef !important;
+  transition: border-color 0.3s ease;
+}
+
+.translation-box:focus {
+  border-color: var(--purple) !important;
+  box-shadow: none !important;
+}
+
+.cursor-pointer {
+  cursor: pointer;
+}
+
+.shadow-sm {
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.05) !important;
+}
+
+.processing {
+  background: rgba(248, 249, 250, 0.8);
+  pointer-events: none;
+}
+
+/* 💡 New: image preview style */
+.image-preview {
+  max-width: 100%;
+  max-height: 300px;
+  display: block;
+  margin: 1rem auto;
+  border: 1px solid #dee2e6;
+  border-radius: 0.5rem;
+  object-fit: contain;
+}
+/* Style pour le bouton flottant */
+.position-relative {
+  position: relative;
+}
+
+.btn-outline-purple {
+  color: #6f42c1;
+  border-color: #6f42c1;
+}
+
+.btn-outline-purple:hover {
+  background-color: #6f42c1;
+  color: white;
+}
+
+/* Animation de copie */
+@keyframes fadeOut {
+  to { opacity: 0; }
+}
+
+.copy-feedback {
+  position: absolute;
+  right: 40px;
+  top: 5px;
+  animation: fadeOut 2s forwards;
+}
+
+/* Optional: app-specific branding */
+.app-title {
+  font-weight: bold;
+  letter-spacing: 1px;
+  font-size: 1.5rem;
+}
